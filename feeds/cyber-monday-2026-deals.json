@@ -85,16 +85,6 @@
     },
     {
       "category": "Tech & TVs",
-      "details": "$100 Best Buy gift card for $60 — in-store only on Black Friday, Nov 27, for My Best Buy members, one per customer while supplies last.",
-      "id": "best-buy-gift-card-100-60",
-      "price": 60,
-      "store": "Best Buy",
-      "title": "$100 Best Buy Gift Card",
-      "url": "https://www.bestbuy.com/site/searchpage.jsp?st=best+buy+gift+card",
-      "wasPrice": 100
-    },
-    {
-      "category": "Tech & TVs",
       "details": "Anker's magnetic power bank with a built-in stand and fast charging — $85.99 in Anker's Black Friday sale, $24 off.",
       "id": "anker-maggo-2-pro",
       "price": 86,
@@ -492,7 +482,27 @@
       "title": "Sony WH-1000XM5 Headphones",
       "url": "https://www.bestbuy.com/site/searchpage.jsp?st=sony+wh-1000xm5",
       "wasPrice": 399
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "A 98-inch Hi-QLED 4K Fire TV with Dolby Vision and HDR10+ — $1,700 off its $2,500 comparable value as a Best Buy Doorbuster, the cheapest giant TV of the weekend.",
+      "id": "hisense-98-qd5-4k-tv",
+      "price": 800,
+      "store": "Best Buy",
+      "title": "Hisense 98\" QD5 4K Fire TV",
+      "url": "https://www.bestbuy.com/site/searchpage.jsp?st=hisense+98+qd5",
+      "wasPrice": 2500
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "DJI's waterproof action camera with a 1/1.3-inch sensor and 4K video at up to 120fps — $120 off its $299 list price, its lowest price ever.",
+      "id": "dji-osmo-action-4-standard",
+      "price": 179,
+      "store": "Amazon",
+      "title": "DJI Osmo Action 4 Standard Combo",
+      "url": "https://www.amazon.com/s?k=dji+osmo+action+4",
+      "wasPrice": 299
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
