@@ -74,6 +74,10 @@ After a change is pushed, wait for the GitHub Pages build to finish and reload t
 
 Before an app update is submitted, open the support and privacy URLs saved in the listing and check they land on that app's folder, not an older app's page. Read the privacy page once against the build being submitted, so a service added in the update is named there before review, not after. Fix any mismatch in the repo first, then open the live page once more to confirm the new copy is showing.
 
+## Updating the FAQ when the app changes
+
+If the Pro price, the deal dates, or what the free version includes changes, update the FAQ at the bottom of this file in the same change. A price or date that is out of date in the FAQ sends readers to a deal that no longer exists, so check the FAQ against the app listing each time the app changes, and open the live page once to confirm the new wording is showing.
+
 ---
 
 ## 📩 Contact Us
