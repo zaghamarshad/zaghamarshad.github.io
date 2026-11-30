@@ -345,9 +345,9 @@
     },
     {
       "category": "Headphones & Audio",
-      "details": "Apple's flagship over-ear headphones with active noise cancelling, spatial audio and a premium aluminium build — $130 off at Amazon for Black Friday.",
+      "details": "Apple's flagship over-ear headphones with active noise cancelling, spatial audio and a premium aluminium build — $150 off at Amazon for Cyber Monday, matching its lowest price ever.",
       "id": "airpods-max-2",
-      "price": 419,
+      "price": 399,
       "store": "Amazon",
       "title": "Apple AirPods Max 2",
       "url": "https://www.amazon.com/s?k=airpods+max+2",
@@ -375,9 +375,9 @@
     },
     {
       "category": "Laptops & Computers",
-      "details": "Apple's latest 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB SSD — $310 off at Amazon, its lowest price in months.",
+      "details": "Apple's latest 13-inch MacBook Air with the M5 chip, 16GB of memory and a 512GB SSD — $300 off at Amazon for Cyber Monday.",
       "id": "macbook-air-13-m5",
-      "price": 989,
+      "price": 999,
       "store": "Amazon",
       "title": "Apple MacBook Air 13\" (M5 Chip, 512 GB)",
       "url": "https://www.amazon.com/s?k=macbook+air+m5",
@@ -502,7 +502,37 @@
       "title": "DJI Osmo Action 4 Standard Combo",
       "url": "https://www.amazon.com/s?k=dji+osmo+action+4",
       "wasPrice": 299
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "Apple's rugged flagship watch with GPS and cellular, satellite SOS and up to 50 hours of battery — $150 off at Amazon, its lowest price ever.",
+      "id": "apple-watch-ultra-4-49mm",
+      "price": 649,
+      "store": "Amazon",
+      "title": "Apple Watch Ultra 4 (GPS + Cellular, 49mm)",
+      "url": "https://www.amazon.com/s?k=apple+watch+ultra+4",
+      "wasPrice": 799
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "Google's latest smartwatch with Fitbit health tracking and a bright always-on display — $115 off at Amazon, its lowest price yet. Pairs with Android phones only.",
+      "id": "google-pixel-watch-5-41mm",
+      "price": 285,
+      "store": "Amazon",
+      "title": "Google Pixel Watch 5 (41mm, Wi-Fi)",
+      "url": "https://www.amazon.com/s?k=google+pixel+watch+5",
+      "wasPrice": 400
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "LG's flagship 2026 OLED with perfect blacks, Brightness Booster and gaming features — half off its $1,999.99 comparable value at Best Buy.",
+      "id": "lg-55-c6-oled-tv",
+      "price": 999,
+      "store": "Best Buy",
+      "title": "LG 55\" C6 OLED evo 4K TV",
+      "url": "https://www.bestbuy.com/site/searchpage.jsp?st=lg+55+c6+oled",
+      "wasPrice": 1999
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
