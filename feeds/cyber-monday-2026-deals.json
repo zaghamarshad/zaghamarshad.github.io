@@ -532,7 +532,37 @@
       "title": "LG 55\" C6 OLED evo 4K TV",
       "url": "https://www.bestbuy.com/site/searchpage.jsp?st=lg+55+c6+oled",
       "wasPrice": 1999
+    },
+    {
+      "category": "Headphones & Audio",
+      "details": "Sonos’ noise-cancelling over-ear headphones with 30-hour battery life and spatial audio — $229 at Walmart, $120 off.",
+      "id": "sonos-ace-headphones",
+      "price": 229,
+      "store": "Walmart",
+      "title": "Sonos Ace Headphones",
+      "url": "https://www.walmart.com/search?q=sonos+ace+headphones",
+      "wasPrice": 349
+    },
+    {
+      "category": "Gaming",
+      "details": "Sony’s pro PS5 controller with remappable back buttons, swappable sticks and a carrying case — $169 at Walmart, $31 off.",
+      "id": "dualsense-edge-controller",
+      "price": 169,
+      "store": "Walmart",
+      "title": "PlayStation DualSense Edge Wireless Controller",
+      "url": "https://www.walmart.com/search?q=dualsense+edge+controller",
+      "wasPrice": 200
+    },
+    {
+      "category": "Laptops & Computers",
+      "details": "Apple’s cheapest MacBook with the A18 Pro chip, 8GB of memory and a 256GB SSD — $599 at Walmart, $100 off.",
+      "id": "macbook-neo-256gb",
+      "price": 599,
+      "store": "Walmart",
+      "title": "Apple MacBook Neo (A18 Pro, 256 GB)",
+      "url": "https://www.walmart.com/search?q=macbook+neo",
+      "wasPrice": 699
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
