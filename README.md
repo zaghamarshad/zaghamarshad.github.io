@@ -78,6 +78,11 @@ Before an app update is submitted, open the support and privacy URLs saved in th
 
 If the Pro price, the deal dates, or what the free version includes changes, update the FAQ at the bottom of this file in the same change. A price or date that is out of date in the FAQ sends readers to a deal that no longer exists, so check the FAQ against the app listing each time the app changes, and open the live page once to confirm the new wording is showing.
 
+## Updating the FAQ after the season ends
+
+The FAQ says deals run through Boxing Day (Dec 26). Once that date has passed, update the FAQ in the same change so it no longer promises deals that are over: say the season has ended and what the app shows now. Check the app listing too, so the page and the listing agree, and open the live page once to confirm the new wording is showing.
+
+
 ---
 
 ## 📩 Contact Us
