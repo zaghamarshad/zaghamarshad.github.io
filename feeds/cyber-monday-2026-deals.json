@@ -562,7 +562,37 @@
       "title": "Apple MacBook Neo (A18 Pro, 256 GB)",
       "url": "https://www.walmart.com/search?q=macbook+neo",
       "wasPrice": 699
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "Oura's slim smart ring tracks sleep, readiness and heart rate — $299 at Target, $100 off its $399 list price. Full metrics need a $5.99/month Oura membership.",
+      "id": "oura-ring-5-target",
+      "price": 299,
+      "store": "Target",
+      "title": "Oura Ring 5",
+      "url": "https://www.target.com/s?searchTerm=oura+ring+5",
+      "wasPrice": 399
+    },
+    {
+      "category": "Headphones & Audio",
+      "details": "Apple's open-fit earbuds with a USB-C charging case and Personalized Spatial Audio — $89 at Walmart, $40 off. This is the standard model without active noise cancelling.",
+      "id": "airpods-4-walmart",
+      "price": 89,
+      "store": "Walmart",
+      "title": "Apple AirPods 4",
+      "url": "https://www.walmart.com/search?q=airpods+4",
+      "wasPrice": 129
+    },
+    {
+      "category": "Tech & TVs",
+      "details": "Anker's Qi2.2 3-in-1 MagSafe charger for iPhone, Apple Watch and AirPods, with a smart display and active cooling — $128.24 at Amazon, matching its all-time low.",
+      "id": "anker-prime-3-in-1-charging-station",
+      "price": 128,
+      "store": "Amazon",
+      "title": "Anker Prime 3-in-1 Wireless Charging Station",
+      "url": "https://www.amazon.com/s?k=anker+prime+3-in-1+wireless+charging+station",
+      "wasPrice": 230
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
