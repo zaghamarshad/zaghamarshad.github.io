@@ -82,10 +82,14 @@ If the Pro price, the deal dates, or what the free version includes changes, upd
 
 The FAQ says deals run through Boxing Day (Dec 26). Once that date has passed, update the FAQ in the same change so it no longer promises deals that are over: say the season has ended and what the app shows now. Check the app listing too, so the page and the listing agree, and open the live page once to confirm the new wording is showing.
 
+## If the site does not update after a push
+
+If a live page still shows the old copy after the build should have finished, check the Pages build itself before pushing again. Open the Actions tab in this repo and look at the latest pages build run: a failed run names the file or step that broke it, and the fix goes in that file, not in a second copy of the same change. Only after the build run shows green and a reload still shows old text should the page be checked in a private window for a cached copy.
+
 
 ---
 
-## 📩 Contact Us
+## Contact Us
 
 For any questions, feedback, or support requests, reach out at:
 
@@ -93,7 +97,7 @@ For any questions, feedback, or support requests, reach out at:
 
 We usually respond within 24-48 hours.
 
-## ❓ Frequently Asked Questions
+## Frequently Asked Questions
 
 **Q: Is the app free?**
 A: Yes, the app is free to download and use. An optional one-time Pro unlock ($4.99, no subscription) removes ads, unlocks an unlimited watchlist, and gives you early alerts.
@@ -104,14 +108,14 @@ A: Deals are curated and updated through the season, from Black Friday (Nov 27) 
 **Q: Why does the app show ads?**
 A: Ads keep the app free for everyone. If you prefer no ads, the one-time Pro unlock removes them. Thank you for your support!
 
-## 🔒 Privacy
+## Privacy
 
 We take your privacy seriously. The app does not collect or store any personal
 information beyond what is described in the App Store privacy label. Ads are
 served by Google AdMob, which uses your device identifier and usage data for
 third-party advertising.
 
-## 📱 About
+## About
 
 - **App name:** Black Friday 2026
 - **Contact:** [reskinmania@gmail.com](mailto:reskinmania@gmail.com)
