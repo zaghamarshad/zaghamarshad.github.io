@@ -86,6 +86,10 @@ The FAQ says deals run through Boxing Day (Dec 26). Once that date has passed, u
 
 If a live page still shows the old copy after the build should have finished, check the Pages build itself before pushing again. Open the Actions tab in this repo and look at the latest pages build run: a failed run names the file or step that broke it, and the fix goes in that file, not in a second copy of the same change. Only after the build run shows green and a reload still shows old text should the page be checked in a private window for a cached copy.
 
+## Reading a page as a new user
+
+Before a new or changed support page is treated as done, read it once as if you had never seen the app. Check that the first line names the app, the contact email is visible without scrolling, and the answers match what the app does now, not what it did in an older version. A page that only makes sense to someone who already knows the app will not help the person who just hit a problem in it.
+
 
 ---
 
