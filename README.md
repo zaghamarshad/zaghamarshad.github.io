@@ -90,6 +90,10 @@ If a live page still shows the old copy after the build should have finished, ch
 
 Before a new or changed support page is treated as done, read it once as if you had never seen the app. Check that the first line names the app, the contact email is visible without scrolling, and the answers match what the app does now, not what it did in an older version. A page that only makes sense to someone who already knows the app will not help the person who just hit a problem in it.
 
+## Checking a page on a slow connection
+
+Open a new or changed support page once on a slow connection and check that the text and the contact email link still work before anything else on the page loads. A reader who just hit a problem in the app may be on weak signal, and the contact email is the part of the page they need most, so it should not depend on images or other files loading first.
+
 
 ---
 
