@@ -96,6 +96,9 @@ Open a new or changed support page once on a slow connection and check that the 
 ## Checking the privacy page against the App Store label
 
 The privacy page and the App Store privacy label should say the same thing. Before a release, read the privacy page next to the label the store shows for the app: if the page names a service the label does not, or the label names data the page leaves out, fix the page first. A reader who finds a mismatch will trust neither one, so check both in the same sitting and open the live page once after the fix.
+## Naming pages the same way in every folder
+
+Use the same page names in every app folder, such as one name for the support page and one for the privacy page. Consistent names make links easy to check and copy between folders, and a link built from the folder name plus the usual page name lands where a reader expects. When a folder uses a different name, note it in the overview list at the top of this file so the exception is visible instead of surprising the next person who edits the site.
 
 ---
 
