@@ -104,12 +104,6 @@ Use the same page names in every app folder, such as one name for the support pa
 
 ## Contact Us
 
-
-
----
-
-## Contact Us
-
 For any questions, feedback, or support requests, reach out at:
 
 **Email:** [reskinmania@gmail.com](mailto:reskinmania@gmail.com)
