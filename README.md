@@ -100,6 +100,11 @@ The privacy page and the App Store privacy label should say the same thing. Befo
 
 Use the same page names in every app folder, such as one name for the support page and one for the privacy page. Consistent names make links easy to check and copy between folders, and a link built from the folder name plus the usual page name lands where a reader expects. When a folder uses a different name, note it in the overview list at the top of this file so the exception is visible instead of surprising the next person who edits the site.
 
+
+## Turning a repeated question into an FAQ entry
+
+When the same support question arrives more than once, add the answer to that app's support page instead of answering it only by email each time. Write the question the way a user would ask it, keep the answer to the steps that fix it, and open the live page once to confirm the new entry shows. The next person with the same problem then finds the fix without waiting for a reply.
+
 ---
 
 ## Contact Us
