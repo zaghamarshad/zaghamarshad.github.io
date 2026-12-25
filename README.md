@@ -105,6 +105,10 @@ Use the same page names in every app folder, such as one name for the support pa
 
 When the same support question arrives more than once, add the answer to that app's support page instead of answering it only by email each time. Write the question the way a user would ask it, keep the answer to the steps that fix it, and open the live page once to confirm the new entry shows. The next person with the same problem then finds the fix without waiting for a reply.
 
+## Checking the page title
+
+Open each support and privacy page and read the title shown in the browser tab. It should name the app and say whether the page is the support page or the privacy page, so a user with several tabs open can tell them apart and a search result does not show a title from another app. Fix a wrong title in that app folder, then open the live page again to confirm the tab shows the new title.
+
 ---
 
 ## Contact Us
