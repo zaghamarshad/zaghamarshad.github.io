@@ -141,3 +141,7 @@ third-party advertising.
 
 - **App name:** Black Friday 2026
 - **Contact:** [reskinmania@gmail.com](mailto:reskinmania@gmail.com)
+
+## Checking the page description
+
+If a support or privacy page carries a short description for search results, read it after each edit. It should name the app and say plainly whether the page is for support or privacy. A description left over from another app folder can send a reader to the right page with the wrong expectation, and it is easy to miss because it does not show in the page body.
