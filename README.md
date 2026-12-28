@@ -145,3 +145,7 @@ third-party advertising.
 ## Checking the page description
 
 If a support or privacy page carries a short description for search results, read it after each edit. It should name the app and say plainly whether the page is for support or privacy. A description left over from another app folder can send a reader to the right page with the wrong expectation, and it is easy to miss because it does not show in the page body.
+
+## Checking the heading order on a page
+
+After editing a support or privacy page, read its headings in order. The page should open with one main heading that names the app, then smaller headings for each section, with no level skipped. A reader scanning on a phone, or using a screen reader, follows those headings to find the contact address or the privacy answer, so a heading used only to make text bigger can send them to the wrong place. Fix the order in that app folder and confirm it on the live page.
