@@ -1,5 +1,5 @@
 {
-  "updated" : "2026-12-29",
+  "updated" : "2026-12-30",
   "version" : 1,
   "videos" : [
     {
@@ -103,6 +103,15 @@
       "title" : "TikTok video",
       "url" : "https:\/\/www.tiktok.com\/@waveofserenity\/video\/7132235001399151877",
       "videoID" : "7132235001399151877"
+    },
+    {
+      "addedDate" : "2026-12-30T19:46:32Z",
+      "author" : "Vibe Pulse ",
+      "category" : "Quran",
+      "source" : "youtube",
+      "title" : "Yah Baten Mein Ghar Nahin Kar Sakta 😂🤣#muftitariqmasood#ytshorts#viralvideo#funnyshorts#fyp#yt",
+      "url" : "https:\/\/www.youtube.com\/shorts\/wY9FNxXrMiY",
+      "videoID" : "wY9FNxXrMiY"
     }
   ]
 }
