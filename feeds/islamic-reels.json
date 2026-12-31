@@ -1,5 +1,5 @@
 {
-  "updated" : "2026-12-30",
+  "updated" : "2026-12-31",
   "version" : 1,
   "videos" : [
     {
@@ -130,6 +130,15 @@
       "title" : "jannat me kuch log dakhil hoga jinke dil parindon ke dil jaise honge#shorts#explore#islamicshorts",
       "url" : "https:\/\/www.youtube.com\/shorts\/2MQunKnLFCs",
       "videoID" : "2MQunKnLFCs"
+    },
+    {
+      "addedDate" : "2026-12-31T02:43:48Z",
+      "author" : "",
+      "category" : "Quran",
+      "source" : "tiktok",
+      "title" : "TikTok video",
+      "url" : "https:\/\/www.tiktok.com\/@dawat_e_haq55\/video\/7723173798064786727",
+      "videoID" : "7723173798064786727"
     }
   ]
 }
