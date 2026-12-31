@@ -149,3 +149,7 @@ If a support or privacy page carries a short description for search results, rea
 ## Checking the heading order on a page
 
 After editing a support or privacy page, read its headings in order. The page should open with one main heading that names the app, then smaller headings for each section, with no level skipped. A reader scanning on a phone, or using a screen reader, follows those headings to find the contact address or the privacy answer, so a heading used only to make text bigger can send them to the wrong place. Fix the order in that app folder and confirm it on the live page.
+
+## Checking image descriptions on a page
+
+If a support page uses a screenshot or icon to show a step, give the image a short description that says what the reader should see or tap. A screen reader reads that text in place of the image, and the same text shows if the image fails to load. Do not leave a copied file name as the description, because it tells the reader nothing about the step. Open the live page after the change and check the description still matches the image beside it.
