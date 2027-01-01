@@ -1,5 +1,5 @@
 {
-  "updated" : "2026-12-31",
+  "updated" : "2027-01-01",
   "version" : 1,
   "videos" : [
     {
@@ -139,6 +139,15 @@
       "title" : "TikTok video",
       "url" : "https:\/\/www.tiktok.com\/@dawat_e_haq55\/video\/7723173798064786727",
       "videoID" : "7723173798064786727"
+    },
+    {
+      "addedDate" : "2027-01-01T22:41:39Z",
+      "author" : "Noor e Hidayet Official TV",
+      "category" : "Quran",
+      "source" : "youtube",
+      "title" : "Hazrat Muhammad ﷺ Ka Shajra-e-Nasab🫀#muftitariqmasood#ytshorts#viralvideo#nasb#khandani#fyp#yt",
+      "url" : "https:\/\/www.youtube.com\/shorts\/U-qGM3QK77Q",
+      "videoID" : "U-qGM3QK77Q"
     }
   ]
 }
